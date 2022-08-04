@@ -9,6 +9,9 @@ The `.yml` files contain several mandatory parameters, and these **cannot** be r
 | features | List of features to use in training |
 | arch_parameters | Architecture parameters to use for the model|
 | n_classes | Number of output labels from the NN. Must be included "arch_parameters"|
-| lambda_lip| lipschitz constant to use for constrained model. Must be included "arch_parameters"|
 | n_nodes| list of the hidden layers. Must be included "arch_parameters"|
+| constraint| Boolean to indicate type of model (constraint or unconstraint). Must include in "arch_parameters" |
+| lambda_lip| lipschitz constant to use for constrained model. Include in "arch_parameters" *if* model is constraint|
+| monotonic_constraints| monotonic constraints for input features. Include in "arch_parameters" *if* model is constraint|
+
 
